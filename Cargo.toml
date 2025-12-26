@@ -1,0 +1,25 @@
+[package]
+name = "mp4_openh264"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"
+
+winit = "0.30"
+wgpu = "28"
+pollster = "0.4"
+bytemuck = { version = "1.24", features = ["derive"] }
+
+mp4 = "0.14"
+openh264 = "0.9"
+openh264-sys2 = "0.9"
+
+crossbeam-channel = "0.5"
+
+cpal = "0.17"
+ringbuf = "0.4"
+symphonia = { version = "0.5", features = ["all"] }
+
